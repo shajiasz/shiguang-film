@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>时光小片 — 把家人的照片，做成一部小电影</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:#1a120b;color:#f5ead9;line-height:1.8}
+  .hero{padding:64px 24px 40px;text-align:center;background:radial-gradient(ellipse at top,#4a2c14,#1a120b 70%)}
+  .hero h1{font-size:40px;letter-spacing:6px;color:#fbbf24}
+  .hero p{margin-top:14px;font-size:17px;color:#e7d8bd}
+  .wrap{max-width:760px;margin:0 auto;padding:24px}
+  video{width:100%;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.6);background:#000}
+  h2{font-size:24px;margin:44px 0 14px;color:#fbbf24}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+  .step{background:#2a1c10;border:1px solid #4a3420;border-radius:14px;padding:20px}
+  .step b{color:#fbbf24;font-size:18px}
+  .prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+  .price{background:#2a1c10;border:1px solid #4a3420;border-radius:14px;padding:24px;text-align:center}
+  .price.hot{border-color:#fbbf24}
+  .price .amt{font-size:36px;font-weight:800;color:#fbbf24}
+  .price ul{list-style:none;text-align:left;font-size:14px;color:#e7d8bd;margin-top:10px}
+  .cta{display:block;text-align:center;background:linear-gradient(90deg,#f59e0b,#ef4444);color:#fff;font-weight:800;font-size:19px;padding:16px;border-radius:999px;text-decoration:none;margin:36px 0 8px}
+  .note{font-size:13px;color:#a68f6d;text-align:center}
+  footer{padding:40px 24px;text-align:center;color:#a68f6d;font-size:13px}
+</style>
+</head>
+<body>
+<div class="hero">
+  <h1>时 光 小 片</h1>
+  <p>把家人的老照片，做成一部会流泪的小电影<br>今年春节，送爸妈一份不一样的礼物</p>
+</div>
+<div class="wrap">
+  <video src="sample.mp4" controls playsinline poster="photos/p2.jpg"></video>
+  <p class="note" style="margin-top:10px">▲ 样品片（AI 生成示意照片，您的成片将使用您提供的真实照片）</p>
+
+  <h2>怎么做</h2>
+  <div class="steps">
+    <div class="step"><b>1. 发照片</b><p>选 10–40 张家人照片发给我们，老照片翻拍也可以。</p></div>
+    <div class="step"><b>2. 写几句话</b><p>告诉我们想对爸妈说的话，我们帮您写成旁白文案。</p></div>
+    <div class="step"><b>3. 48 小时交付</b><p>配乐、字幕、转场、旁白一应俱全，成片发到您手机，转发到家庭群即可。</p></div>
+  </div>
+
+  <h2>价格</h2>
+  <div class="prices">
+    <div class="price"><div>温馨版</div><div class="amt">¥199</div>
+      <ul><li>· 15 张照片 · 约 1 分钟</li><li>· 配乐 + 字幕</li><li>· 48 小时交付</li></ul></div>
+    <div class="price hot"><div>感动版（推荐）</div><div class="amt">¥299</div>
+      <ul><li>· 30 张照片 · 约 2 分钟</li><li>· 配乐 + 字幕 + AI 旁白</li><li>· 含 1 次免费修改</li><li>· 48 小时交付</li></ul></div>
+    <div class="price"><div>典藏版</div><div class="amt">¥499</div>
+      <ul><li>· 40 张照片 · 约 3 分钟</li><li>· 老照片修复增强</li><li>· 旁白 + 含 2 次修改</li><li>· 24 小时加急交付</li></ul></div>
+  </div>
+
+  <a class="cta" href="#order">春节档期有限 · 立即预订</a>
+  <p class="note" id="order">添加微信咨询预订（下单后照片仅用于制作，交付后 7 天内删除，绝不外传）</p>
+
+  <h2>适合这些时刻</h2>
+  <p>春节团圆 · 父母寿宴 · 母亲节/父亲节 · 异地子女送父母 · 祖父母纪念 · 婚礼回顾</p>
+</div>
+<footer>时光小片 · 用照片留住时光</footer>
+</body>
+</html>
